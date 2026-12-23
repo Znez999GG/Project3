@@ -85,4 +85,5 @@ int main() {
 
     std::cout << "Max месяц: " << d3 + 1 << "\n";
     std::cout << "Min месяц: " << e3 + 1 << "\n";
+    return 0;
 }
